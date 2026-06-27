@@ -37,6 +37,18 @@ I translated that process into explicit stages and controls:
 | Weak connection to source data | Source-row lineage in every report group |
 | Easy to overwrite a prior draft | New output directory required for each run |
 
+## My role and design decisions
+
+I mapped the manual payment-review process into explicit validation, selection,
+ownership, grouping, and reconciliation stages. I defined the data contracts,
+built the standard-library Python pipeline and CLI, added automated control
+tests, and separated the reusable implementation from private operational data.
+
+The key design decision was to fail closed when ownership is ambiguous rather
+than produce a plausible but unverified result. I also kept payment approval
+outside the automation boundary: the pipeline prepares auditable evidence, and
+a human reviewer decides whether that evidence is ready for payment use.
+
 ## Demonstrated engineering skills
 
 - Requirements and workflow design for a real operational process
@@ -132,4 +144,3 @@ and property-based test coverage.
 No open-source license has been selected yet. Until one is added, the default
 copyright restrictions apply. Choose a license intentionally before inviting
 external reuse or contributions.
-
