@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.coverage
+.pytest_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+demo-output/
+
+# Production and local operational data must never enter this repository.
+input/
+runs/
+private-config/
+*.env
+
